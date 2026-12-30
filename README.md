@@ -52,33 +52,23 @@ out-of-sample backtesting.
 9. Value-at-Risk estimation
 10. Expanding window backtesting and Kupiec test
 
+
 ## Model Specification
 
-The selected specification combines an autoregressive
-conditional mean with GARCH conditional variance and
-standardized Student-t innovations.
+The selected specification combines an autoregressive conditional mean with GARCH conditional variance and standardized Student-t innovations.
 
 ### Conditional Mean
 
-$$
-r_t = c + \phi_1 r_{t-1} + \phi_2 r_{t-2} + \varepsilon_t
-$$
+$$r_t = c + \phi_1 r_{t-1} + \phi_2 r_{t-2} + \varepsilon_t$$
 
 ### Conditional Variance
 
-$$
-\sigma_t^2 = \omega + \alpha \varepsilon_{t-1}^2
-+ \beta \sigma_{t-1}^2
-$$
+$$\sigma_t^2 = \omega + \alpha \varepsilon_{t-1}^2 + \beta \sigma_{t-1}^2$$
 
 ### Value-at-Risk
 
-$$
-VaR_{t+1}^{(0.05)} =
-\mu_{t+1} + \sigma_{t+1}
-t_\nu^{-1}(0.05)
-\sqrt{\frac{\nu-2}{\nu}}
-$$
+$$VaR_{t+1}^{(0.05)} = \mu_{t+1} + \sigma_{t+1} t_\nu^{-1}(0.05) \sqrt{\frac{\nu-2}{\nu}}$$
+
 
 ## Model Diagnostics
 
